@@ -6,7 +6,7 @@
 <link rel="canonical" href="https://professordanielpinheiro.com.br/">
 <meta property="og:title" content="Professor Daniel Pinheiro">
 <meta property="og:description" content="Administração pública, política e democracia: palestras, consultoria e entrevistas.">
-<meta property="og:image" content="https://professordanielpinheiro.com.br/img/retrato.jpg">
+<meta property="og:image" content="https://professordanielpinheiro.com.br/img/d_hero.jpg">
 <title>Professor Daniel Pinheiro · Administração Pública, Política e Democracia</title>
 <meta name="description" content="Prof. Dr. Daniel Pinheiro, professor de Administração Pública da ESAG/UDESC, pesquisador e consultor em gestão. Palestras, consultoria, entrevistas e análises sobre política, gestão pública e democracia.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@400;500;600&display=swap">
@@ -63,7 +63,7 @@ nav .btn{padding:12px 18px;min-height:42px}
 .ctas{display:flex;gap:12px;flex-wrap:wrap}
 .ctas .btn.ln{color:#fff}
 .portrait{position:relative;justify-self:end;width:min(380px,100%)}
-.portrait .ph{position:relative;aspect-ratio:372/560;overflow:hidden;clip-path:inset(100% 0 0 0);animation:clip 1.4s .3s cubic-bezier(.7,0,.2,1) forwards}
+.portrait .ph{position:relative;aspect-ratio:372/560;background:#fff;overflow:hidden;clip-path:inset(100% 0 0 0);animation:clip 1.4s .3s cubic-bezier(.7,0,.2,1) forwards}
 @keyframes clip{to{clip-path:inset(0)}}
 .portrait img{width:100%;height:100%;object-fit:cover;filter:saturate(.9) contrast(1.05)}
 .portrait:before{content:"";position:absolute;inset:-14px 14px 14px -14px;border:1.5px solid var(--sun)}
@@ -199,6 +199,7 @@ nav .btn{padding:12px 18px;min-height:42px}
 .who b{display:block;font:600 1.2rem/1.1 'Cormorant Garamond',serif}
 .who span{font-size:.84rem;color:var(--mut)}
 .steps{counter-reset:s;display:grid;gap:14px}
+.cimg{width:100%;height:380px;object-fit:cover;object-position:center 42%;background:#fff;border-bottom:4px solid var(--red)}
 .steps div{counter-increment:s;display:grid;grid-template-columns:70px 1fr;gap:18px;padding:24px;background:var(--ink);color:#f4efe5;position:relative;overflow:hidden}
 .steps div:before{content:"0" counter(s);font:400 2.8rem/1 'Anton';color:var(--sun)}
 .steps h4{font:600 1.35rem/1.1 'Cormorant Garamond',serif;margin-bottom:6px}
@@ -226,6 +227,7 @@ nav .btn{padding:12px 18px;min-height:42px}
 .ct{background:var(--red);color:#fff;text-align:center;position:relative;overflow:hidden}
 .ct h2{font:400 clamp(2.6rem,7vw,6rem)/.95 'Anton';text-transform:uppercase;margin:16px auto 22px;max-width:14ch}
 .ct h2 em{color:var(--sun);font-style:normal}
+.cav{width:132px;height:132px;border-radius:50%;object-fit:cover;object-position:center 18%;background:#fff;margin:0 auto 18px;border:4px solid var(--sun);box-shadow:0 20px 40px -15px rgba(0,0,0,.5)}
 .ct .kick{color:#fff;justify-content:center}.ct .kick:before{display:none}
 .ct p{max-width:50ch;margin:0 auto 30px;color:#f3d5d8}
 .ct .btn{background:var(--ink)}.ct .btn.ln{background:transparent;color:#fff}
@@ -262,7 +264,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       </div>
     </div>
     <div class="portrait">
-      <div class="ph"><img src="img/retrato.jpg" alt="Professor Daniel Pinheiro"></div>
+      <div class="ph"><img src="img/d_hero.jpg" alt="Professor Daniel Pinheiro" style="object-position:center 12%"></div>
       <div class="badge"><b>TOP 100</b><span>cientistas de Administração Pública do Brasil · AD Scientific Index 2023</span></div>
     </div>
   </div>
@@ -361,6 +363,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <div class="who"><div><b>Prefeituras</b><span>gestão, planejamento e transparência</span></div><div><b>Câmaras</b><span>capacitação de vereadores e servidores</span></div><div><b>Escolas</b><span>educação política e cidadã</span></div><div><b>Empresas</b><span>gestão e cenários de mercado</span></div></div>
       <a class="btn" style="margin-top:26px" href="https://wa.me/5548996153489?text=Ol%C3%A1%2C%20professor%20Daniel%21%20Vi%20seu%20site%20e%20gostaria%20de%20conversar%20sobre%20consultoria%20em%20gest%C3%A3o." target="_blank" rel="noopener"><svg><use href="#w"/></svg>Conversar sobre consultoria</a></div>
     <div class="steps rv">
+      <img class="cimg" src="img/d_bracos.jpg" alt="Professor Daniel Pinheiro, consultor em gestão">
       <div><span><h4>Diagnóstico</h4><p>Escuta, leitura de dados e entendimento do problema real da organização.</p></span></div>
       <div><span><h4>Plano</h4><p>Recomendações claras, com base em evidência e no que já funciona em outros lugares.</p></span></div>
       <div><span><h4>Acompanhamento</h4><p>Capacitação da equipe e apoio na implementação, até virar rotina.</p></span></div>
@@ -374,13 +377,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div class="fgrid">
       <a class="card rv" href="https://www.instagram.com/debatepronto/" target="_blank" rel="noopener"><div class="cv"><img src="img/podcast.jpg" alt="" style="object-position:center 25%"></div><div class="bd"><span class="at">@debatepronto</span><h3>Debate Pronto</h3><p>O perfil do professor: análises, bastidores da docência, publicações e agenda.</p><span class="go">Ver no Instagram ↗</span></div></a>
       <a class="card rv" href="https://www.instagram.com/educacaoeculturapolitica/" target="_blank" rel="noopener"><div class="cv stack" style="background:var(--teal)"><img src="img/p_cultura.jpg" alt=""><img src="img/p_impostos.jpg" alt=""></div><div class="bd"><span class="at">@educacaoeculturapolitica</span><h3>Educação e Cultura Política</h3><p>Programa de extensão e pesquisa da ESAG/UDESC, com ações voltadas para a democracia e a cidadania.</p><span class="go">Ver no Instagram ↗</span></div></a>
-      <a class="card rv" href="https://www.instagram.com/pesquisadorsaudavel/" target="_blank" rel="noopener"><div class="cv"><img src="img/retrato.jpg" alt="" style="object-position:center 20%"></div><div class="bd"><span class="at">@pesquisadorsaudavel</span><h3>Pesquisador Saudável</h3><p>O outro lado da rotina de pesquisa. Conheça o projeto no Instagram.</p><span class="go">Ver no Instagram ↗</span></div></a>
+      <a class="card rv" href="https://www.instagram.com/pesquisadorsaudavel/" target="_blank" rel="noopener"><div class="cv" style="background:#fff"><img src="img/d_sorriso.jpg" alt="" style="object-position:center 12%"></div><div class="bd"><span class="at">@pesquisadorsaudavel</span><h3>Pesquisador Saudável</h3><p>O outro lado da rotina de pesquisa. Conheça o projeto no Instagram.</p><span class="go">Ver no Instagram ↗</span></div></a>
     </div>
   </div>
 </section>
 
 <section class="ct" id="contato">
   <div class="wrap rv">
+    <img class="cav" src="img/d_frente.jpg" alt="Professor Daniel Pinheiro">
     <div class="kick">Contato</div>
     <h2>Vamos levar esse <em>debate</em> até você?</h2>
     <p>Palestras, oficinas, consultorias e entrevistas. Conte o que você precisa e receba uma proposta.</p>
