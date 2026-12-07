@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://professordanielpinheiro.com.br/">
+<meta property="og:title" content="Professor Daniel Pinheiro">
+<meta property="og:description" content="Administração pública, política e democracia: palestras, consultoria e entrevistas.">
+<meta property="og:image" content="https://professordanielpinheiro.com.br/img/retrato.jpg">
+<title>Professor Daniel Pinheiro · Administração Pública, Política e Democracia</title>
+<meta name="description" content="Prof. Dr. Daniel Pinheiro, professor de Administração Pública da ESAG/UDESC, pesquisador e consultor em gestão. Palestras, consultoria, entrevistas e análises sobre política, gestão pública e democracia.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@400;500;600&display=swap">
+<style>
+:root{--ink:#0f1b2b;--ink2:#1a2a3f;--paper:#f4efe5;--paper2:#ebe4d6;--teal:#0a8a80;--red:#b3202f;--sun:#f2c230;--mut:#5f6774;--line:#d9d0bf}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.6 'Jost',system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.kick{font:600 .72rem/1 'Jost';letter-spacing:.28em;text-transform:uppercase;color:var(--red);display:flex;align-items:center;gap:10px}
+.kick:before{content:"";width:28px;height:2px;background:currentColor}
+h2{font:500 clamp(2.3rem,5vw,4rem)/1 'Cormorant Garamond',serif;letter-spacing:-.01em;margin:16px 0 18px}
+h2 em{color:var(--red)}
+.lead{font-size:1.08rem;color:var(--mut);max-width:58ch}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;font:600 .8rem/1 'Jost';letter-spacing:.14em;text-transform:uppercase;background:var(--red);color:#fff;transition:.25s;min-height:48px}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px -14px var(--red)}
+.btn.ln{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+.btn svg{width:18px;height:18px;fill:currentColor}
+section{padding:clamp(80px,11vw,140px) 0}
+.rv{opacity:0;transform:translateY(30px);transition:1s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}*{animation:none!important}}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto;z-index:50;transition:.35s;color:#fff}
+nav.solid{background:rgba(15,27,43,.94);backdrop-filter:blur(10px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand b{font:400 1.2rem/1 'Anton';letter-spacing:.04em;text-transform:uppercase}
+.brand small{display:block;font-size:.62rem;letter-spacing:.26em;text-transform:uppercase;opacity:.7;margin-top:4px}
+.mark{width:40px;height:40px;border:1.5px solid var(--sun);display:grid;place-items:center;font:600 1.15rem/1 'Cormorant Garamond';color:var(--sun)}
+nav ul{display:flex;gap:28px;list-style:none;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase}
+nav ul a{opacity:.8}nav ul a:hover{opacity:1;color:var(--sun)}
+nav .btn{padding:12px 18px;min-height:42px}
+@media(max-width:900px){nav ul{display:none}}
+
+/* hero */
+.hero{min-height:100svh;background:var(--ink);color:#f4efe5;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:120px 0 60px}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(60% 70% at 78% 40%,rgba(10,138,128,.28),transparent 70%),radial-gradient(40% 50% at 10% 90%,rgba(179,32,47,.25),transparent 70%)}
+.hgrid{position:relative;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:end}
+.hero h1{font:400 clamp(3.6rem,10vw,8.6rem)/.88 'Anton',sans-serif;text-transform:uppercase;letter-spacing:.005em}
+.hero h1 span{display:block;overflow:hidden}
+.hero h1 i{display:block;font-style:normal;transform:translateY(105%);animation:up 1.1s cubic-bezier(.2,.8,.2,1) forwards}
+.hero h1 span:nth-child(2) i{animation-delay:.12s;color:var(--sun)}
+@keyframes up{to{transform:none}}
+.hero .tit{font:500 italic clamp(1.4rem,2.6vw,2rem)/1.2 'Cormorant Garamond',serif;margin:22px 0 14px;color:#fff;max-width:26ch}
+.rot{display:inline-block;color:var(--sun);border-bottom:2px solid var(--sun);min-width:7ch;transition:opacity .35s}
+.hero .sub{color:#b9c0ca;max-width:52ch;font-size:1rem}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 30px}
+.pills span{border:1px solid rgba(255,255,255,.22);padding:7px 13px;font-size:.78rem;letter-spacing:.04em}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.ctas .btn.ln{color:#fff}
+.portrait{position:relative;justify-self:end;width:min(380px,100%)}
+.portrait .ph{position:relative;aspect-ratio:372/560;overflow:hidden;clip-path:inset(100% 0 0 0);animation:clip 1.4s .3s cubic-bezier(.7,0,.2,1) forwards}
+@keyframes clip{to{clip-path:inset(0)}}
+.portrait img{width:100%;height:100%;object-fit:cover;filter:saturate(.9) contrast(1.05)}
+.portrait:before{content:"";position:absolute;inset:-14px 14px 14px -14px;border:1.5px solid var(--sun)}
+.badge{position:absolute;left:-46px;bottom:34px;background:var(--paper);color:var(--ink);padding:14px 16px;width:200px;box-shadow:0 30px 50px -20px #000;transform:rotate(-2deg)}
+.badge b{display:block;font:400 2rem/1 'Anton';color:var(--red)}
+.badge span{font-size:.74rem;line-height:1.35;display:block;margin-top:4px}
+.scroll{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);font-size:.62rem;letter-spacing:.3em;color:#8d96a3}
+@media(max-width:860px){.hgrid{grid-template-columns:1fr}.portrait{justify-self:start;width:min(300px,78%);margin-left:30px;order:-1}.hero{align-items:flex-start;padding-top:100px}.badge{left:-30px;width:170px}}
+
+.soc{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:22px;font-size:.84rem}
+.soc a{display:inline-flex;align-items:center;gap:7px;opacity:.85;transition:.2s;min-height:36px}.soc a:hover{opacity:1;color:var(--sun)}
+.soc svg{width:17px;height:17px;fill:currentColor}
+.arq{margin-top:56px;background:#fff;padding:clamp(20px,3vw,34px);box-shadow:0 30px 60px -40px rgba(0,0,0,.4)}
+.arqh{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;justify-content:space-between;margin-bottom:18px}
+.arqh b{font:400 clamp(2.4rem,5vw,3.4rem)/1 'Anton';color:var(--red)}
+.arqh h3{font:600 1.5rem/1.1 'Cormorant Garamond',serif}
+.arqh p{font-size:.88rem;color:var(--mut)}
+.yrs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.yrs button{border:1px solid var(--line);padding:7px 12px;font-size:.82rem;min-height:38px}
+.yrs button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.qbox{width:100%;border:1px solid var(--line);padding:12px 14px;font:inherit;font-size:.95rem;background:var(--paper);margin-bottom:10px}
+.ml{list-style:none}
+.ml li a{display:grid;grid-template-columns:54px 1fr auto;gap:12px;align-items:center;padding:12px 4px;border-bottom:1px solid var(--line);transition:.2s}
+.ml li a:hover{background:var(--paper);padding-left:10px}
+.ml .yr{font:400 1rem/1 'Anton';color:var(--teal)}
+.ml .tt{font-size:.95rem;line-height:1.35}
+.ml .tt small{display:block;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin-top:3px}
+.ml .go{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--red);font-weight:600;white-space:nowrap}
+.more{margin-top:16px;display:flex;gap:10px;flex-wrap:wrap}
+@media(max-width:600px){.ml li a{grid-template-columns:44px 1fr}.ml .go{display:none}}
+/* marquee */
+.marq{background:var(--red);color:#fff;overflow:hidden;white-space:nowrap;padding:14px 0;font:400 1.05rem/1 'Anton';letter-spacing:.08em;text-transform:uppercase}
+.marq div{display:inline-block;animation:mq 32s linear infinite}
+.marq span{margin:0 26px}.marq span:nth-child(even){color:var(--sun)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* plenario */
+.plen{background:var(--paper)}
+.pgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.hemi{position:relative}
+.hemi svg{width:100%;height:auto;overflow:visible}
+.seat{fill:#d8cfbd;transition:fill .5s,transform .3s;transform-box:fill-box;transform-origin:center}
+.seat.on{fill:var(--ink2)}
+.seat.hl{fill:var(--red);cursor:pointer}
+.seat.hl.act{fill:var(--sun);transform:scale(1.5)}
+.hemi .ctr{position:absolute;left:50%;bottom:0;transform:translateX(-50%);text-align:center;width:60%}
+.hemi .ctr b{display:block;font:400 clamp(3rem,7vw,5.4rem)/.9 'Anton';color:var(--ink)}
+.hemi .ctr span{font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--mut)}
+.facts{list-style:none;display:grid;gap:2px}
+.facts button{width:100%;text-align:left;display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:center;padding:12px 14px;border-left:3px solid transparent;transition:.25s}
+.facts button i{font:400 1.05rem/1 'Anton';color:var(--red);font-style:normal}
+.facts button b{font-weight:600;display:block;line-height:1.25}
+.facts button small{color:var(--mut);font-size:.84rem;display:block;line-height:1.35;margin-top:2px}
+.facts button.act{background:#fff;border-left-color:var(--red);box-shadow:0 10px 30px -20px rgba(0,0,0,.4)}
+@media(max-width:900px){.pgrid{grid-template-columns:1fr}}
+
+/* trajetoria */
+.traj{background:var(--ink);color:#f4efe5}
+.traj .lead{color:#aab2bd}
+.tl{position:relative;margin-top:60px;display:grid;gap:0}
+.tl:before{content:"";position:absolute;left:120px;top:0;bottom:0;width:2px;background:rgba(255,255,255,.12)}
+.tl .bar{position:absolute;left:120px;top:0;width:2px;height:0;background:var(--sun);transition:height .2s linear}
+.ev{display:grid;grid-template-columns:120px 1fr;gap:40px;padding:22px 0;position:relative}
+.ev .y{font:400 2rem/1 'Anton';color:#5b6676;text-align:right;padding-right:28px;transition:.4s}
+.ev:after{content:"";position:absolute;left:114px;top:30px;width:14px;height:14px;border-radius:50%;background:var(--ink);border:2px solid #5b6676;transition:.4s}
+.ev.in .y{color:var(--sun)}.ev.in:after{background:var(--sun);border-color:var(--sun)}
+.ev h3{font:600 1.5rem/1.15 'Cormorant Garamond',serif}
+.ev p{color:#aab2bd;font-size:.95rem;max-width:60ch;margin-top:6px}
+.ev .thumb{display:flex;gap:10px;margin-top:14px}
+.ev .thumb img{width:120px;height:150px;object-fit:cover;object-position:top;box-shadow:0 20px 30px -18px #000}
+@media(max-width:640px){.tl:before,.tl .bar{left:62px}.ev{grid-template-columns:62px 1fr;gap:22px}.ev .y{font-size:1.25rem;padding-right:14px}.ev:after{left:56px;top:26px}}
+
+/* debate */
+.deb{background:var(--paper2)}
+.dgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px}
+.q{perspective:1200px;aspect-ratio:3/4;cursor:pointer}
+.q .in{position:relative;width:100%;height:100%;transition:transform .8s cubic-bezier(.3,.7,.2,1);transform-style:preserve-3d}
+.q.f .in{transform:rotateY(180deg)}
+.q .fc,.q .bk{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden}
+.q .fc img{width:100%;height:100%;object-fit:cover;object-position:top}
+.q .fc:after{content:"toque para a resposta ↻";position:absolute;left:0;right:0;bottom:0;padding:30px 12px 12px;background:linear-gradient(transparent,rgba(0,0,0,.75));color:#fff;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;text-align:center}
+.q .bk{transform:rotateY(180deg);background:var(--ink);color:#f4efe5;padding:22px;display:flex;flex-direction:column;justify-content:space-between}
+.q .bk b{font:400 1.25rem/1.05 'Anton';text-transform:uppercase;color:var(--sun)}
+.q .bk p{font:500 1.18rem/1.3 'Cormorant Garamond',serif}
+.q .bk small{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:#8d96a3}
+@media(max-width:900px){.dgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.q .bk p{font-size:1.02rem}.q .bk{padding:16px}.q .bk b{font-size:1.02rem}}
+
+/* midia */
+.mgrid{display:grid;grid-template-columns:1.2fr .8fr;gap:22px;margin-top:44px}
+.feat{position:relative;background:var(--ink);color:#fff;overflow:hidden;min-height:440px;display:flex;align-items:flex-end}
+.feat img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 20%;transition:transform 1.2s}
+.feat:hover img{transform:scale(1.04)}
+.feat:before{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,rgba(8,16,26,.92));z-index:1}
+.feat .tx{position:relative;z-index:2;padding:28px}
+.tag{display:inline-block;background:var(--sun);color:var(--ink);font-size:.66rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;padding:5px 10px}
+.feat h3{font:400 clamp(1.6rem,3vw,2.3rem)/1 'Anton';text-transform:uppercase;margin:12px 0 8px}
+.play{position:absolute;z-index:2;top:50%;left:50%;width:84px;height:84px;margin:-42px;border-radius:50%;background:rgba(179,32,47,.92);display:grid;place-items:center;box-shadow:0 0 0 0 rgba(179,32,47,.6);animation:pulse 2.2s infinite}
+.play:after{content:"";border-left:22px solid #fff;border-top:14px solid transparent;border-bottom:14px solid transparent;margin-left:6px}
+@keyframes pulse{70%{box-shadow:0 0 0 26px rgba(179,32,47,0)}100%{box-shadow:0 0 0 0 rgba(179,32,47,0)}}
+.side{display:grid;gap:22px}
+.mini{display:grid;grid-template-columns:130px 1fr;background:#fff;align-items:stretch;box-shadow:0 20px 40px -30px rgba(0,0,0,.4)}
+.mini img{width:100%;height:100%;object-fit:cover;object-position:top}
+.mini div{padding:18px}
+.mini h4{font:600 1.22rem/1.15 'Cormorant Garamond',serif;margin:8px 0 4px}
+.mini p{font-size:.86rem;color:var(--mut)}
+.slots{border:1.5px dashed var(--line);padding:18px;text-align:center;color:var(--mut);font-size:.9rem}
+@media(max-width:900px){.mgrid{grid-template-columns:1fr}.feat{min-height:380px}}
+
+/* palestras */
+.pal{background:var(--ink);color:#f4efe5}
+.pal .lead{color:#aab2bd}
+.palg{display:grid;grid-template-columns:1fr 1fr;gap:50px;margin-top:40px;align-items:start}
+.step{margin-bottom:28px}
+.step h4{font:600 .72rem/1 'Jost';letter-spacing:.24em;text-transform:uppercase;color:var(--sun);margin-bottom:12px}
+.ch{display:flex;flex-wrap:wrap;gap:8px}
+.ch button{border:1px solid rgba(255,255,255,.22);padding:11px 15px;font-size:.9rem;transition:.2s;min-height:44px;text-align:left}
+.ch button:hover{border-color:var(--sun)}
+.ch button.on{background:var(--sun);border-color:var(--sun);color:var(--ink);font-weight:600}
+.ticket{background:var(--paper);color:var(--ink);padding:30px;position:sticky;top:100px;box-shadow:0 40px 60px -30px #000}
+.ticket:before,.ticket:after{content:"";position:absolute;left:0;right:0;height:12px;background:radial-gradient(circle at 8px 0,transparent 7px,var(--paper) 7.5px) 0 0/16px 12px repeat-x}
+.ticket:before{top:-12px;transform:rotate(180deg)}.ticket:after{bottom:-12px}
+.ticket small{font-size:.66rem;letter-spacing:.26em;text-transform:uppercase;color:var(--red);font-weight:600}
+.ticket h3{font:500 2rem/1.05 'Cormorant Garamond',serif;margin:10px 0 18px;min-height:2.1em}
+.ticket dl{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;font-size:.92rem;border-top:1px dashed var(--line);padding-top:16px;margin-bottom:22px}
+.ticket dt{color:var(--mut)}.ticket dd{font-weight:600}
+.ticket .btn{width:100%;justify-content:center}
+@media(max-width:900px){.palg{grid-template-columns:1fr}.ticket{position:relative;top:0}}
+
+/* consultoria */
+.cgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:start}
+.who{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
+.who div{background:#fff;padding:16px;border-top:3px solid var(--teal)}
+.who b{display:block;font:600 1.2rem/1.1 'Cormorant Garamond',serif}
+.who span{font-size:.84rem;color:var(--mut)}
+.steps{counter-reset:s;display:grid;gap:14px}
+.steps div{counter-increment:s;display:grid;grid-template-columns:70px 1fr;gap:18px;padding:24px;background:var(--ink);color:#f4efe5;position:relative;overflow:hidden}
+.steps div:before{content:"0" counter(s);font:400 2.8rem/1 'Anton';color:var(--sun)}
+.steps h4{font:600 1.35rem/1.1 'Cormorant Garamond',serif;margin-bottom:6px}
+.steps p{font-size:.92rem;color:#aab2bd}
+@media(max-width:900px){.cgrid{grid-template-columns:1fr}}
+
+/* frentes */
+.fr{background:var(--paper2)}
+.fgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px}
+.card{background:#fff;display:flex;flex-direction:column;transition:.3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 30px 50px -30px rgba(0,0,0,.4)}
+.card .cv{aspect-ratio:4/3;overflow:hidden;position:relative;background:var(--ink)}
+.card .cv img{width:100%;height:100%;object-fit:cover;object-position:top}
+.card .cv.stack img{position:absolute;width:62%;height:auto;aspect-ratio:3/4;box-shadow:0 20px 30px -15px rgba(0,0,0,.6)}
+.card .cv.stack img:nth-child(1){left:6%;top:12%;transform:rotate(-6deg)}
+.card .cv.stack img:nth-child(2){right:6%;top:8%;transform:rotate(5deg)}
+.card .bd{padding:22px;flex:1;display:flex;flex-direction:column}
+.card .at{font-weight:600;color:var(--teal);font-size:.95rem}
+.card h3{font:600 1.5rem/1.1 'Cormorant Garamond',serif;margin:6px 0 8px}
+.card p{font-size:.9rem;color:var(--mut);flex:1}
+.card .go{margin-top:16px;font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--red)}
+@media(max-width:900px){.fgrid{grid-template-columns:1fr}}
+
+/* contato */
+.ct{background:var(--red);color:#fff;text-align:center;position:relative;overflow:hidden}
+.ct h2{font:400 clamp(2.6rem,7vw,6rem)/.95 'Anton';text-transform:uppercase;margin:16px auto 22px;max-width:14ch}
+.ct h2 em{color:var(--sun);font-style:normal}
+.ct .kick{color:#fff;justify-content:center}.ct .kick:before{display:none}
+.ct p{max-width:50ch;margin:0 auto 30px;color:#f3d5d8}
+.ct .btn{background:var(--ink)}.ct .btn.ln{background:transparent;color:#fff}
+footer{background:var(--ink);color:#8d96a3;font-size:.8rem;padding:30px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.wa{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.45)}
+.wa svg{width:30px;height:30px;fill:#fff}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><symbol id="w" viewBox="0 0 24 24"><path fill="currentColor" d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4c-1-1.6-1.5-3.4-1.5-5.2C2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9 1.9 1.9 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zM20.5 3.5C18.2 1.2 15.2 0 12 0 5.4 0 .1 5.3.1 11.9c0 2.1.6 4.2 1.6 6L0 24l6.3-1.7c1.8 1 3.8 1.5 5.7 1.5 6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.4-8.4z"/></symbol></svg>
+<svg width="0" height="0" style="position:absolute"><symbol id="ig" viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM17.5 6a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></symbol><symbol id="lt" viewBox="0 0 24 24"><path d="M6 2h9l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm8 1.5V8h4.5L14 3.5zM8 12h8v1.6H8V12zm0 3.4h8V17H8v-1.6zm0-6.8h4v1.6H8V8.6z"/></symbol></svg>
+
+<nav id="nav"><div class="wrap">
+  <a class="brand" href="#topo"><span class="mark">DP</span><span><b>Daniel Pinheiro</b><small>Prof. Dr. · ESAG/UDESC</small></span></a>
+  <ul><li><a href="#trajetoria">Trajetória</a></li><li><a href="#debate">Debate pronto</a></li><li><a href="#midia">Entrevistas</a></li><li><a href="#palestras">Palestras</a></li><li><a href="#consultoria">Consultoria</a></li></ul>
+  <a class="btn" href="#palestras">Contratar</a>
+</div></nav>
+
+<header class="hero" id="topo">
+  <div class="wrap hgrid">
+    <div>
+      <div class="kick" style="color:var(--sun)">Administração pública · Política · Democracia</div>
+      <h1 style="margin-top:18px"><span><i>Daniel</i></span><span><i>Pinheiro</i></span></h1>
+      <p class="tit">Ciência para entender e melhorar a <span class="rot" id="rot">gestão pública</span>.</p>
+      <p class="sub">Doutor em Administração (UFSC), professor do Departamento de Administração Pública e do Mestrado e Doutorado da ESAG/UDESC, pesquisador e consultor em gestão. Coordena o Programa de Extensão em Educação e Cultura Política e leva a ciência para fora da universidade: em sala de aula, na imprensa, em palestras e em consultorias.</p>
+      <div class="pills"><span>25 anos de docência</span><span>16 anos de ESAG/UDESC</span><span>Doutor em Administração</span><span>Top 100 · Adm. Pública no Brasil</span><span>+160 entrevistas na imprensa</span></div>
+      <div class="ctas"><a class="btn" href="#palestras">Contratar palestra</a><a class="btn ln" href="#consultoria">Consultoria em gestão</a></div>
+      <div class="soc">
+        <a href="https://www.instagram.com/debatepronto/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#ig"/></svg>@debatepronto</a>
+        <a href="https://www.instagram.com/educacaoeculturapolitica/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#ig"/></svg>@educacaoeculturapolitica</a>
+        <a href="https://www.instagram.com/pesquisadorsaudavel/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#ig"/></svg>@pesquisadorsaudavel</a>
+        <a href="http://lattes.cnpq.br/3825643700930578" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#lt"/></svg>Currículo Lattes</a>
+      </div>
+    </div>
+    <div class="portrait">
+      <div class="ph"><img src="img/retrato.jpg" alt="Professor Daniel Pinheiro"></div>
+      <div class="badge"><b>TOP 100</b><span>cientistas de Administração Pública do Brasil · AD Scientific Index 2023</span></div>
+    </div>
+  </div>
+  <div class="scroll">ROLE ↓</div>
+</header>
+
+<div class="marq"><div>
+  <span>Cultura política</span><span>Transparência pública</span><span>Políticas públicas</span><span>Participação cidadã</span><span>Desinformação</span><span>Gestão pública</span><span>Poder Legislativo</span><span>Democracia</span>
+  <span>Cultura política</span><span>Transparência pública</span><span>Políticas públicas</span><span>Participação cidadã</span><span>Desinformação</span><span>Gestão pública</span><span>Poder Legislativo</span><span>Democracia</span>
+</div></div>
+
+<section class="plen" id="plenario">
+  <div class="wrap pgrid">
+    <div class="hemi rv"><svg id="hemi" viewBox="0 0 600 320" aria-hidden="true"></svg><div class="ctr"><b id="cnum">0</b><span id="clab">anos de docência</span></div></div>
+    <div class="rv">
+      <div class="kick">O plenário</div>
+      <h2>Uma carreira com <em>quórum</em>.</h2>
+      <p class="lead" style="margin-bottom:22px">Cada cadeira em vermelho guarda um marco. Toque numa delas, ou na lista.</p>
+      <ul class="facts" id="facts"></ul>
+    </div>
+  </div>
+</section>
+
+<section class="traj" id="trajetoria">
+  <div class="wrap">
+    <div class="rv"><div class="kick" style="color:var(--sun)">Trajetória</div><h2>Vinte e cinco anos de <em style="color:var(--sun)">sala de aula</em>.</h2>
+    <p class="lead">Em um país onde a escolha da docência ainda costuma ser questionada, ele segue fazendo o que gosta: compartilhar conhecimento.</p></div>
+    <a class="btn ln" style="margin-top:26px;color:var(--sun)" href="http://lattes.cnpq.br/3825643700930578" target="_blank" rel="noopener">Ver Currículo Lattes completo ↗</a>
+    <div class="tl" id="tl"><div class="bar" id="tlbar"></div>
+      <div class="ev"><div class="y">2000</div><div><h3>Administração na UFRN</h3><p>Graduação em Administração pela Universidade Federal do Rio Grande do Norte.</p></div></div>
+      <div class="ev"><div class="y">2001</div><div><h3>O começo na docência</h3><p>Início de uma carreira de professor que completa 25 anos em agosto de 2026.</p></div></div>
+      <div class="ev"><div class="y">2003</div><div><h3>Mestre pela UFPR</h3><p>Mestrado em Administração na Universidade Federal do Paraná, como bolsista do CNPq.</p></div></div>
+      <div class="ev"><div class="y">2010</div><div><h3>ESAG/UDESC</h3><p>Professor do Departamento de Administração Pública da ESAG, na Universidade do Estado de Santa Catarina, onde soma 16 anos.</p></div></div>
+      <div class="ev"><div class="y">2013</div><div><h3>Doutor em Administração pela UFSC</h3><p>Tese sobre a vida e o trabalho do professor pesquisador em Administração no Sul do Brasil.</p></div></div>
+      <div class="ev"><div class="y">2017</div><div><h3>Diretor de Extensão da ESAG</h3><p>Diretor de Extensão de 2017 a 2021. Desde 2018, coordena o Programa de Extensão em Educação e Cultura Política.</p></div></div>
+      <div class="ev"><div class="y">2022</div><div><h3>Coordenador da pós-graduação</h3><p>Coordenou o Programa de Pós-Graduação em Administração (Mestrado e Doutorado) da ESAG/UDESC entre 2022 e 2023.</p></div></div>
+      <div class="ev"><div class="y">2023</div><div><h3>Entre os 100 melhores do Brasil</h3><p>Listado no World Top 100 Business &amp; Management / Public Administration Scientists in Brazil, do AD Scientific Index.</p><div class="thumb"><img src="img/premio.jpg" alt="Ranking AD Scientific Index 2023"></div></div></div>
+      <div class="ev"><div class="y">2025</div><div><h3>Pesquisa internacional</h3><p>Artigo publicado na Inderscience: “The automotive sector at the end of the ice age? Market insights to manage a new ecosystem”, com Eduardo Jara e Pietro Lanzini.</p><div class="thumb"><img src="img/artigo.jpg" alt="Artigo publicado na Inderscience"></div></div></div>
+      <div class="ev"><div class="y">2026</div><div><h3>25 anos e a Carteira Nacional Docente</h3><p>Bodas de prata com a sala de aula. Viva a docência, viva o respeito.</p><div class="thumb"><img src="img/carteira.jpg" alt="Carteira Nacional Docente do Brasil"></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="deb" id="debate">
+  <div class="wrap">
+    <div class="rv"><div class="kick">Debate pronto</div><h2>Perguntas que todo <em>cidadão</em> deveria saber responder.</h2>
+    <p class="lead">Conteúdo produzido pelo programa Educação e Cultura Política. Toque em cada card para ver a resposta.</p></div>
+    <div class="dgrid" id="dgrid"></div>
+  </div>
+</section>
+
+<section id="midia">
+  <div class="wrap">
+    <div class="rv"><div class="kick">Entrevistas e análises</div><h2>Na <em>mídia</em>.</h2>
+    <p class="lead">Análise política com base em pesquisa, sem achismo. Entrevistas, podcasts e participações em programas.</p></div>
+    <div class="mgrid">
+      <a class="feat rv" href="#" onclick="return false"><img src="img/podcast.jpg" alt="Daniel Pinheiro em entrevista sobre as Eleições 2026"><span class="play" aria-hidden="true"></span><div class="tx"><span class="tag">Podcast · Eleições 2026</span><h3>Análises do 1º turno das Eleições 26</h3><p style="color:#c7ced8;font-size:.92rem">O que os resultados dizem sobre o comportamento do eleitor e a cultura política brasileira.</p></div></a>
+      <div class="side rv">
+        <div class="mini"><img src="img/premio.jpg" alt=""><div><span class="tag">Reconhecimento</span><h4>Top 100 cientistas de Administração Pública do Brasil</h4><p>AD Scientific Index, 2023.</p></div></div>
+        <div class="mini"><img src="img/artigo.jpg" alt=""><div><span class="tag">Artigo</span><h4>Mercado automotivo e um novo ecossistema</h4><p>Inderscience, v. 25, n. 1, 2025.</p></div></div>
+        <a class="slots" href="#arquivo" style="display:block">Mais de 160 entrevistas em rádio, TV, jornais e podcasts<br><small>veja o arquivo completo abaixo ↓</small></a>
+      </div>
+    </div>
+    <div class="arq rv" id="arquivo">
+      <div class="arqh"><div><b id="mcount">161</b><h3>entrevistas e participações na imprensa</h3><p>Do Currículo Lattes, de 2016 a 2026. Toque em uma para buscar a matéria.</p></div>
+        <a class="btn ln" href="http://lattes.cnpq.br/3825643700930578" target="_blank" rel="noopener">Ver no Lattes ↗</a></div>
+      <div class="yrs" id="yrs"></div>
+      <input class="qbox" id="mq" placeholder="Buscar tema: eleições, democracia, mobilidade, fake news…" aria-label="Buscar entrevista">
+      <ul class="ml" id="ml"></ul>
+      <div class="more"><button class="btn ln" id="mmore">Ver mais entrevistas</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="pal" id="palestras">
+  <div class="wrap">
+    <div class="rv"><div class="kick" style="color:var(--sun)">Palestras e oficinas</div><h2>Monte a sua <em style="color:var(--sun)">palestra</em>.</h2>
+    <p class="lead">Escolha o tema, o público e o formato. O pedido chega pronto no WhatsApp do professor.</p></div>
+    <div class="palg">
+      <div class="rv">
+        <div class="step"><h4>1 · Tema</h4><div class="ch" data-k="tema"><button>Cultura política e participação cidadã</button><button>Transparência pública: como acompanhar o dinheiro público</button><button>Desinformação política: como não cair</button><button>Políticas públicas na prática</button><button>Gestão pública e inovação</button><button>Como funciona o Poder Legislativo</button></div></div>
+        <div class="step"><h4>2 · Público</h4><div class="ch" data-k="pub"><button>Câmara de vereadores</button><button>Prefeitura e servidores</button><button>Escola e estudantes</button><button>Empresa</button><button>Evento e congresso</button></div></div>
+        <div class="step"><h4>3 · Formato</h4><div class="ch" data-k="fmt"><button>Palestra</button><button>Oficina prática</button><button>Mediação de debate</button><button>Aula magna</button></div></div>
+      </div>
+      <div class="ticket rv"><small>Seu convite</small><h3 id="tk-t">Escolha um tema</h3>
+        <dl><dt>Público</dt><dd id="tk-p">—</dd><dt>Formato</dt><dd id="tk-f">—</dd><dt>Com</dt><dd>Prof. Dr. Daniel Pinheiro</dd></dl>
+        <a class="btn" id="tk-go" href="https://wa.me/5548996153489" target="_blank" rel="noopener"><svg><use href="#w"/></svg>Pedir proposta</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="consultoria">
+  <div class="wrap cgrid">
+    <div class="rv"><div class="kick">Consultoria em gestão</div><h2>Pesquisa aplicada a quem <em>decide</em>.</h2>
+      <p class="lead">Diagnóstico e apoio técnico para organizações públicas e privadas que querem decidir melhor, com método e evidência.</p>
+      <div class="who"><div><b>Prefeituras</b><span>gestão, planejamento e transparência</span></div><div><b>Câmaras</b><span>capacitação de vereadores e servidores</span></div><div><b>Escolas</b><span>educação política e cidadã</span></div><div><b>Empresas</b><span>gestão e cenários de mercado</span></div></div>
+      <a class="btn" style="margin-top:26px" href="https://wa.me/5548996153489?text=Ol%C3%A1%2C%20professor%20Daniel%21%20Vi%20seu%20site%20e%20gostaria%20de%20conversar%20sobre%20consultoria%20em%20gest%C3%A3o." target="_blank" rel="noopener"><svg><use href="#w"/></svg>Conversar sobre consultoria</a></div>
+    <div class="steps rv">
+      <div><span><h4>Diagnóstico</h4><p>Escuta, leitura de dados e entendimento do problema real da organização.</p></span></div>
+      <div><span><h4>Plano</h4><p>Recomendações claras, com base em evidência e no que já funciona em outros lugares.</p></span></div>
+      <div><span><h4>Acompanhamento</h4><p>Capacitação da equipe e apoio na implementação, até virar rotina.</p></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="fr">
+  <div class="wrap">
+    <div class="rv"><div class="kick">Projetos</div><h2>Três frentes, um <em>propósito</em>.</h2></div>
+    <div class="fgrid">
+      <a class="card rv" href="https://www.instagram.com/debatepronto/" target="_blank" rel="noopener"><div class="cv"><img src="img/podcast.jpg" alt="" style="object-position:center 25%"></div><div class="bd"><span class="at">@debatepronto</span><h3>Debate Pronto</h3><p>O perfil do professor: análises, bastidores da docência, publicações e agenda.</p><span class="go">Ver no Instagram ↗</span></div></a>
+      <a class="card rv" href="https://www.instagram.com/educacaoeculturapolitica/" target="_blank" rel="noopener"><div class="cv stack" style="background:var(--teal)"><img src="img/p_cultura.jpg" alt=""><img src="img/p_impostos.jpg" alt=""></div><div class="bd"><span class="at">@educacaoeculturapolitica</span><h3>Educação e Cultura Política</h3><p>Programa de extensão e pesquisa da ESAG/UDESC, com ações voltadas para a democracia e a cidadania.</p><span class="go">Ver no Instagram ↗</span></div></a>
+      <a class="card rv" href="https://www.instagram.com/pesquisadorsaudavel/" target="_blank" rel="noopener"><div class="cv"><img src="img/retrato.jpg" alt="" style="object-position:center 20%"></div><div class="bd"><span class="at">@pesquisadorsaudavel</span><h3>Pesquisador Saudável</h3><p>O outro lado da rotina de pesquisa. Conheça o projeto no Instagram.</p><span class="go">Ver no Instagram ↗</span></div></a>
+    </div>
+  </div>
+</section>
+
+<section class="ct" id="contato">
+  <div class="wrap rv">
+    <div class="kick">Contato</div>
+    <h2>Vamos levar esse <em>debate</em> até você?</h2>
+    <p>Palestras, oficinas, consultorias e entrevistas. Conte o que você precisa e receba uma proposta.</p>
+    <div class="ctas" style="justify-content:center"><a class="btn" href="https://wa.me/5548996153489?text=Ol%C3%A1%2C%20professor%20Daniel%21%20Vi%20seu%20site%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener"><svg><use href="#w"/></svg>Falar no WhatsApp</a><a class="btn ln" href="http://lattes.cnpq.br/3825643700930578" target="_blank" rel="noopener">Currículo Lattes</a></div>
+    <div class="soc" style="justify-content:center;color:#fff">
+      <a href="https://www.instagram.com/debatepronto/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#ig"/></svg>@debatepronto</a>
+      <a href="https://www.instagram.com/educacaoeculturapolitica/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#ig"/></svg>@educacaoeculturapolitica</a>
+      <a href="https://www.instagram.com/pesquisadorsaudavel/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#ig"/></svg>@pesquisadorsaudavel</a>
+      <a href="tel:+5548996153489">📞 (48) 99615-3489</a>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>© 2026 Prof. Dr. Daniel Pinheiro · Florianópolis/SC</span><span>Experiência digital produzida por @fluxo.negócios</span></div></footer>
+<a class="wa" href="https://wa.me/5548996153489?text=Ol%C3%A1%2C%20professor%20Daniel%21%20Vi%20seu%20site%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="#w"/></svg></a>
+
+<script>
+const $=id=>document.getElementById(id);
+const WA=t=>'https://wa.me/5548996153489?text='+encodeURIComponent(t);
+// nav
+addEventListener('scroll',()=>$('nav').classList.toggle('solid',scrollY>40),{passive:true});
+// rotating word
+const RW=['gestão pública','política','democracia','cidadania'];let ri=0;setInterval(()=>{const r=$('rot');r.style.opacity=0;setTimeout(()=>{ri=(ri+1)%RW.length;r.textContent=RW[ri];r.style.opacity=1},350)},2600);
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv,.ev').forEach(e=>io.observe(e));
+
+// plenário
+const FACTS=[[25,'anos de docência','Completados em agosto de 2026.'],[16,'anos de ESAG/UDESC','Departamento de Administração Pública.'],[100,'Top 100 do Brasil','Cientistas de Administração Pública · AD Scientific Index 2023.'],[2013,'Doutor em Administração','UFSC. Mestre pela UFPR (2003) e graduado pela UFRN (2000).'],['ECP','Educação e Cultura Política','Coordena o programa de extensão desde 2018.'],['2025','Artigo internacional','Publicado na Inderscience.'],[161,'entrevistas na imprensa','Rádio, TV, jornais e podcasts, registradas no Currículo Lattes.'],['26','Eleições 2026','Análises do 1º turno em podcast.']];
+const svg=$('hemi'),NS='http://www.w3.org/2000/svg';const seats=[];
+const rows=[[125,14],[160,18],[195,22],[230,26],[265,30]];
+rows.forEach(([r,n])=>{for(let i=0;i<n;i++){const a=Math.PI-(Math.PI*(i+.5)/n);const x=300+r*Math.cos(a),y=300-r*Math.sin(a);const c=document.createElementNS(NS,'circle');c.setAttribute('cx',x.toFixed(1));c.setAttribute('cy',y.toFixed(1));c.setAttribute('r',8.5);c.setAttribute('class','seat');svg.appendChild(c);seats.push({c,a})}});
+seats.sort((p,q)=>q.a-p.a);
+const HL=[8,22,36,50,64,78,92,104].map(i=>seats[i].c);
+HL.forEach((c,i)=>{c.classList.add('hl');c.dataset.i=i;c.addEventListener('click',()=>pick(i))});
+$('facts').innerHTML=FACTS.map((f,i)=>`<li><button data-i="${i}"><i>${f[0]}</i><span><b>${f[1]}</b><small>${f[2]}</small></span></button></li>`).join('');
+$('facts').querySelectorAll('button').forEach(b=>b.onclick=()=>pick(+b.dataset.i));
+let cur=-1;function count(v){if(typeof v!=='number'){$('cnum').textContent=v;return}let t0=null;const step=t=>{t0??=t;const p=Math.min(1,(t-t0)/900);$('cnum').textContent=Math.round(v*p);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)}
+function pick(i){cur=i;HL.forEach((c,j)=>c.classList.toggle('act',j===i));$('facts').querySelectorAll('button').forEach((b,j)=>b.classList.toggle('act',j===i));$('clab').textContent=FACTS[i][1];count(FACTS[i][0])}
+new IntersectionObserver((es,o)=>{if(!es[0].isIntersecting)return;o.disconnect();seats.forEach((s,i)=>setTimeout(()=>s.c.classList.add('on'),i*14));setTimeout(()=>pick(0),seats.length*14);let k=0;setInterval(()=>{if(document.hidden)return;k=(cur+1)%FACTS.length;if(!document.querySelector('#plenario:hover'))pick(k)},4200)},{threshold:.35}).observe($('plenario'));
+
+// timeline bar
+addEventListener('scroll',()=>{const t=$('tl').getBoundingClientRect();const p=Math.min(1,Math.max(0,(innerHeight*.6-t.top)/t.height));$('tlbar').style.height=(p*100)+'%'},{passive:true});
+
+// debate cards
+const Q=[['p_democ','Democracia é só votar?','Não. A participação não termina nas urnas: acompanhar, cobrar e propor também é democracia.'],['p_impostos','Para onde vai o dinheiro dos impostos?','Arrecadação, planejamento orçamentário, execução das despesas e políticas públicas. E dá para acompanhar tudo isso.'],['p_transp','O que é transparência pública?','É o direito de saber onde o dinheiro público é usado e quais informações o governo deve disponibilizar.'],['p_desinfo','O que é desinformação política?','Informação falsa ou distorcida que circula para confundir. Antes de compartilhar: fonte, data e contexto.'],['p_afinal','Afinal, o que é cultura política?','O conjunto de crenças, valores e atitudes de uma sociedade em relação à política.'],['p_polpub','O que é uma política pública?','Ações e decisões do poder público para enfrentar problemas que afetam a sociedade.'],['p_maioria','Maioria, oposição e situação?','Três conceitos essenciais para entender como funciona o Poder Legislativo.'],['p_cultura','Leitura clássica','A Cultura Cívica, de Almond e Verba (1963): um clássico para entender cultura política e participação cidadã.']];
+const IM={p_democ:'img/p_democ.jpg',p_impostos:'img/p_impostos.jpg',p_transp:'img/p_transp.jpg',p_desinfo:'img/p_desinfo.jpg',p_afinal:'img/p_afinal.jpg',p_polpub:'img/p_polpub.jpg',p_maioria:'img/p_maioria.jpg',p_cultura:'img/p_cultura.jpg'};
+$('dgrid').innerHTML=Q.map(q=>`<div class="q rv" role="button" tabindex="0" aria-label="${q[1]}"><div class="in"><div class="fc"><img src="${IM[q[0]]}" alt=""></div><div class="bk"><b>${q[1]}</b><p>${q[2]}</p><small>Educação e Cultura Política</small></div></div></div>`).join('');
+document.querySelectorAll('.q').forEach(q=>{io.observe(q);const t=()=>q.classList.toggle('f');q.onclick=t;q.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}}});
+
+// arquivo de entrevistas
+const MD=[["Abstenção bate recorde no Estado, e grandes cidades concentram alta",2026,"Entrevista"],["Alesc aprova mudanças nas regras de emendas parlamentares em Santa Catarina",2026,"Entrevista"],["Amin, Carlos Moisés e Raimundo Colombo: ex-governadores de SC não se elegem em 2026",2026,"Entrevista"],["Apuração ao Vivo: Voto+ ND",2026,"Entrevista"],["Apuração das Eleições - ALESC",2026,"Entrevista"],["Às vésperas da campanha: o que explica demora de Flávio Bolsonaro e Zema para definir nomes de vices",2026,"Entrevista"],["Combate à desinformação nas eleições",2026,"Entrevista"],["Comerciantes conseguiram ocupar espaços públicos sem licitação por mais de 60 anos",2026,"Entrevista"],["Como Carol de Toni venceu queda de braço e desbancou Amin em duelo de gerações por candidatura",2026,"Entrevista"],["Contradições do PSD de Kassab marcam eleições estaduais pelo país",2026,"Entrevista"],["Conversas Cruzadas",2026,"Entrevista"],["Criciúma elege seis dos 16 deputados federais, bate recorde em 20 anos e Sul amplia força em SC; veja mapa",2026,"Entrevista"],["Debates podem decidir as eleições?",2026,"Entrevista"],["Deputados e senadores tem o controle do país hoje, afirma analista politico de SC",2026,"Entrevista"],["Eleições 2026: os bastidores que já movimentam Santa Catarina",2026,"Entrevista"],["Eleitores falam sobre expectativa para o governo",2026,"Entrevista"],["Eleitores independentes viram flanco para Augusto Cury e são tidos como decisivos na corrida presidencial",2026,"Entrevista"],["Esquerda busca nome de centro para disputar governo de SC e liberar petista ao Senado",2026,"Entrevista"],["Farol: a luz que falta nos portais da transparência",2026,"Entrevista"],["Federação condiciona apoio a Amin e ameaça seguir sem o governador do PL em SC",2026,"Entrevista"],["Jamais eleita, esquerda patina para ganhar relevância no estado mais conservador do país",2026,"Entrevista"],["Mais de 1 milhão de eleitores não votaram no primeiro turno das eleições",2026,"Entrevista"],["Muito além de Jair Renan: SC tem mais de 60 vereadores concorrendo a cargos nas Eleições 2026",2026,"Entrevista"],["Nova Composição da Assembleia Legislativa",2026,"Entrevista"],["O que está em jogo com processo de cassação de Jorge Seif e qual o impacto nas eleições em SC",2026,"Entrevista"],["Os desafios da integração metropolitana",2026,"Entrevista"],["Prefeitura de Florianópolis emite decreto que redefine os limites territoriais da cidade",2026,"Entrevista"],["Prioridades dos Brasileiros que Senadores Eleitos Deverão Atender",2026,"Entrevista"],["Quem são os políticos que fizeram de SC o estado mais conservador do país",2026,"Entrevista"],["Ranking das vaquinhas virtuais para eleições 2026 tem presidenciável da Missão e youtuber do PSOL",2026,"Entrevista"],["Representatividade feminina avança nas eleições em SC",2026,"Entrevista"],["Votações expressivas ampliam debate sobre mulheres na política de SC",2026,"Entrevista"],["Análise, recursos e reflexo político: o que dizem especialistas após julgamento de Bolsonaro",2025,"Entrevista"],["Anistia ganha força sob influência de Tarcísio",2025,"Entrevista"],["Como anistia ganhou força em meio a julgamento de Bolsonaro e quais os impactos para 2026",2025,"Entrevista"],["Como Carlos Bolsonaro pode reverter desaprovação na disputa pelo Senado de Santa Catarina",2025,"Entrevista"],["Do mito à prisão: Bolsonaro foi de voo meteórico à queda por golpe e deixa desafio de sucessão",2025,"Entrevista"],["Educação no Ar | Professor da Udesc ajuda MEC a levar democracia às escolas",2025,"Entrevista"],["Eleições 2026: racha na direita de SC pode abrir raro caminho para a esquerda nas eleições no Estado",2025,"Entrevista"],["Mobilidade Sustentável | EP 03 - Corredor elétrico vai impulsionar uso de carros elétricos em SC",2025,"Entrevista"],["Oito pontos que explicam o que esperar da política de SC e do Brasil em 2026",2025,"Entrevista"],["Quais efeitos os conflitos no bolsonarismo podem ter sobre as eleições de 2026",2025,"Entrevista"],["A fila de 583 dias no SUS em Floripa",2024,"Entrevista"],["Abstenção alta no 1º turno nas eleições de 2024 alerta para desencanto com a política",2024,"Entrevista"],["Acordos comerciais e contraponto a Lula: as estratégias da política internacional de SC",2024,"Entrevista"],["Alto índice de indecisos no voto a prefeito de São Paulo evidencia que jogo está em aberto",2024,"Entrevista"],["Assédio Moral Eleitoral em SC",2024,"Entrevista"],["Bolsonaro volta a atacar STF e vacinas da covid-19 em entrevista a influencer português; veja vídeo",2024,"Entrevista"],["Campanha Eleitoral começa nesta sexta-feira",2024,"Entrevista"],["Cartilha sobre Constituição da Udesc é lançada pelo STF, em Brasília",2024,"Entrevista"],["Cobertura Eleições 2024 Santa Catarina",2024,"Comentário"],["Consolidação da direita em Santa Catarina atrai jovens que fortalecem os partidos",2024,"Entrevista"],["Conversas Cruzadas",2024,"Entrevista"],["Corrida dos partidos em SC tem disparada do PL, queda na esquerda e direita renovada desde 2000",2024,"Entrevista"],["Corrida por vagas de vice nas eleições de 2024 é indefinição de pré-campanha em SC",2024,"Entrevista"],["Eleição em Floripa: Topázio Reeleito, Câmara com menos mulheres e Alta abstenção",2024,"Entrevista"],["Eleições 2024: SC tem 17 pré-candidatas mulheres nas 20 maiores cidades",2024,"Entrevista"],["Eleições 2024: SC tem 40 mil jovens entre 16 e 17 anos com título de eleitor",2024,"Entrevista"],["Eleições municipais impactam diretamente o cotidiano das cidades de SC",2024,"Entrevista"],["Eleições municipais indicam ascensão de novas lideranças da direita no Brasil",2024,"Entrevista"],["Eleições municipais: 12 gestores municipais de SC na disputa eleitoral",2024,"Entrevista"],["Em Florianópolis, apenas um terço dos vereadores eleitos não exerceram outros mandatos",2024,"Entrevista"],["Horário Eleitoral em Rádio e TV começa nesta sexta-feira",2024,"Entrevista"],["Horário eleitoral em rádio e TV termina nesta quinta; veja o que esperar do último dia",2024,"Entrevista"],["Lula blinda Padilha, mas já negociou sucessores durante sobrevida de ministros; relembre",2024,"Entrevista"],["Marçal quer confundir eleitor distraído na hora de votar",2024,"Entrevista"],["Ministério Público do Trabalho já registrou 20 denúncias de assédio moral eleitoral em SC",2024,"Entrevista"],["O impacto da Operação Presságio nas eleições",2024,"Entrevista"],["O que é voto útil? Entenda a estratégia de candidatos nesta reta final de campanha",2024,"Entrevista"],["O que esperar da pesquisa Datafolha hoje, após semana de debates mornos e pedidos de voto útil",2024,"Entrevista"],["O que esperar do 1º turno das eleições em Florianópolis",2024,"Entrevista"],["O que está em jogo no segundo turno das eleições neste domingo",2024,"Entrevista"],["O que são votos válidos?",2024,"Entrevista"],["PL de Bolsonaro e PT de Lula vão se enfrentar em 8 capitais e estão juntos em São Luís",2024,"Entrevista"],["Por que 18 prefeitos foram presos em Santa Catarina",2024,"Entrevista"],["Por que queda de candidaturas no país teve impacto menor em SC nas Eleições 2024",2024,"Entrevista"],["Pré-candidatos usam redes para aquecimento antes da campanha eleitoral em SC",2024,"Entrevista"],["Prédios, convenção conservadora e Jair Renan: Balneário Camboriú se torna cidade-chave para bolsonarismo nas eleições",2024,"Entrevista"],["SC vai receber mais de R$ 2,1 bilhões de recursos do PAC",2024,"Entrevista"],["Sem Marçal, especialistas preveem 2º turno em SP com mais debate de propostas",2024,"Entrevista"],["Eleições de Florianópolis em 2024: quem são os pré-candidatos à prefeitura da capital catarinense",2023,"Entrevista"],["Insegurança e corrupção impactam bem-estar no Brasil, aponta novo índice",2023,"Entrevista"],["Aberto o prazo para o financiamento coletivo",2022,"Entrevista"],["Alesc tem número recorde de candidatos após protagonismo político e mudança na lei",2022,"Entrevista"],["Busca por votos na rua se intensifica em SC a poucos dias da eleição",2022,"Entrevista"],["Candidatos ao governo de SC correm contra o tempo para definir vice",2022,"Entrevista"],["Candidatos de SC com 'Bolsonaro' ou 'Lula' no nome da urna têm problemas no TRE",2022,"Entrevista"],["Candidatos de SC reciclam jingles e entram na onda do sertanejo na eleição de 2022",2022,"Entrevista"],["Celeiro de Promessas: entenda a função dos planos de governo",2022,"Entrevista"],["Combate à Desinformação nas Eleições 2022",2022,"Entrevista"],["Como se desenha a disputa pela cadeira de SC no Senado",2022,"Entrevista"],["Como serão as convenções partidárias que definem o cenário eleitoral em SC",2022,"Entrevista"],["Compliance e Empresários na Política",2022,"Entrevista"],["Compliance e o papel dos empresários na política",2022,"Entrevista"],["Confiança e interesse dos jovens na política",2022,"Programa"],["Confiança na Política",2022,"Programa"],["Dancinha, alfinetada, projetos: os pré-candidatos ao governo de SC no TikTok",2022,"Entrevista"],["Deputados reeleitos em SC recebem menos votos em 2022",2022,"Entrevista"],["Disputa entre Lula e Bolsonaro bota SC na rota das visitas de campanha",2022,"Entrevista"],["Eleições 2022",2022,"Entrevista"],["Emoções e Política",2022,"Programa"],["Entenda o que é o fundo eleitoral e por que os partidos o desejam tanto",2022,"Entrevista"],["Família e Formação Política",2022,"Programa"],["Florianópolis é a capital mais competitiva do país",2022,"Entrevista"],["Força de bolsonaristas no primeiro turno revela direita enraizada no Brasil",2022,"Entrevista"],["IBGE levanta dados para atualizar políticas públicas",2022,"Entrevista"],["Liberdade e Política",2022,"Programa"],["Mais de 70% dos gastos de Bolsonaro com viagens a SC foram com férias e motociatas",2022,"Entrevista"],["Número de abstenções bate recorde nas Eleições 2022 em SC: 'Receio do antagonismo'",2022,"Entrevista"],["Número de eleitores de 16 e 17 anos cresce 244% em SC; saiba o que motivou alta adesão",2022,"Entrevista"],["O que mudou no cenário eleitoral de SC em um mês",2022,"Entrevista"],["Orçamento, renúncia fiscal e infraestrutura: os desafios da transição de governo em SC",2022,"Entrevista"],["Os espaços da política",2022,"Programa"],["Padre Kelmon faz pelo menos 1 voto em 96% das cidades de SC",2022,"Entrevista"],["Participação feminina na política",2022,"Programa"],["Participação no contexto da Política",2022,"Programa"],["Partidos Políticos",2022,"Programa"],["Podcast Voto+: como escolher um candidato?",2022,"Entrevista"],["Polarização e desconfiança em políticos afastam brasileiros das eleições",2022,"Entrevista"],["Qual o histórico do seu candidato?",2022,"Programa"],["Quociente eleitoral: entenda de uma vez por todas como funciona esse cálculo",2022,"Entrevista"],["Redes sociais e a política",2022,"Programa"],["Saiba o que faz um Deputado",2022,"Entrevista"],["Sete pontos que devem fazer as Eleições 2022 serem marcantes na política de SC",2022,"Entrevista"],["Só 12 municípios de Santa Catarina têm PIB maior que o fundo eleitoral",2022,"Entrevista"],["Tempo e Política",2022,"Programa"],["Terceira Via",2022,"Entrevista"],["Vaquinha para o seu candidato: saiba como funciona o Financiamento Coletivo nas eleições",2022,"Entrevista"],["Veja os partidos que mais ganharam e perderam deputados com troca-troca para eleições 2022",2022,"Entrevista"],["Você sabe como o Poder Executivo administra o orçamento? Entenda",2022,"Entrevista"],["Você sabia que a política está presente no dia a dia? Entenda",2022,"Entrevista"],["Votos de Lula e unidade na esquerda garantem inédita ida do PT ao segundo turno em SC",2022,"Entrevista"],["Auxílio emergencial do estado está entre as prioridades do governador após retorno ao cargo",2021,"Entrevista"],["Cidadania",2021,"Entrevista"],["Democracia Participativa e Manifestações",2021,"Entrevista"],["Retrospectiva Política 2021",2021,"Entrevista"],["Veja quanto deputados e senadores de SC gastaram de cota parlamentar em 3 anos de mandato",2021,"Entrevista"],["Papo Reto: SC tem mais de 187 mil jovens, mas só 22 mil deles devem votar",2020,"Entrevista"],["Desafios de Criciúma: especialistas e entidades apontam prioridades para a cidade",2020,"Entrevista"],["É importante conhecer o que faz um vereador",2020,"Entrevista"],["É importante se identificar com os candidatos, ressalta professor de Educação e Cultura Política",2020,"Entrevista"],["Eleições 2020",2020,"Entrevista"],["Eleições 2020 terão menos eleitores jovens em SC: educação política é chave para engajamento",2020,"Entrevista"],["Eu Político: Responsabilidade de Votar",2020,"Entrevista"],["Implicações do Projeto de Lei das Fake News",2020,"Entrevista"],["Lei das Fake News",2020,"Entrevista"],["Papo Reto: Cerca de 22 mil jovens vão votar pela primeira vez neste ano em SC",2020,"Entrevista"],["Qual é o papel do vereador?",2020,"Entrevista"],["Representatividade e Voto Democrático",2020,"Entrevista"],["Confira sete cidades que criaram soluções de mobilidade e podem inspirar ações em Florianópolis",2019,"Entrevista"],["Novo e PSL são os partidos com maior alta de filiações em Santa Catarina",2019,"Entrevista"],["Santa Catarina debate regras para uso das patinetes elétricas",2019,"Entrevista"],["Veja quais são as sugestões para resolver os problemas de trânsito na Grande Florianópolis",2019,"Entrevista"],["Essa foi a eleição das fake news, afirma especialista sobre a disputa presidencial",2018,"Entrevista"],["Eleições 2018",2018,"Programa"],["Especialistas comentam casos de agressões motivadas por ideologias políticas",2018,"Entrevista"],["Esquizofrenia eleitoral: quando a polarização política provoca violência",2018,"Entrevista"],["Levantamento traça perfil e comportamento do eleitor do Sul do país",2018,"Entrevista"],["Número de candidatos ligados à segurança pública sobe 55% em Santa Catarina",2018,"Entrevista"],["Cenário político conturbado não é barreira para estudantes que almejam a política",2017,"Entrevista"],["Eleições 2016",2016,"Programa"]];let MY='',MN=12;
+const yrs=['Todas',...[...new Set(MD.map(m=>m[1]))].sort((a,b)=>b-a)];
+$('yrs').innerHTML=yrs.map((y,i)=>`<button data-y="${i?y:''}" class="${i?'':'on'}">${y}</button>`).join('');
+$('yrs').onclick=e=>{const b=e.target.closest('button');if(!b)return;$('yrs').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));MY=b.dataset.y;MN=12;ml()};
+$('mq').oninput=()=>{MN=12;ml()};$('mmore').onclick=()=>{MN+=20;ml()};
+const nrm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+function ml(){const q=nrm($('mq').value.trim());const f=MD.filter(m=>(!MY||m[1]==MY)&&(!q||nrm(m[0]).includes(q)));
+ $('mcount').textContent=f.length;
+ $('ml').innerHTML=f.slice(0,MN).map(m=>`<li><a href="https://www.google.com/search?q=${encodeURIComponent('"'+m[0]+'" Daniel Pinheiro')}" target="_blank" rel="noopener"><span class="yr">${m[1]}</span><span class="tt">${m[0]}<small>${m[2]==='Entrevista'?'Entrevista':m[2]==='Programa'?'Programa de rádio ou TV':'Comentário'}</small></span><span class="go">ver matéria ↗</span></a></li>`).join('')||'<li style="padding:16px 0;color:var(--mut)">Nenhuma entrevista com esse tema.</li>';
+ $('mmore').style.display=f.length>MN?'':'none'}
+ml();
+
+// palestra builder
+const sel={tema:'',pub:'',fmt:''};
+document.querySelectorAll('.ch').forEach(g=>g.querySelectorAll('button').forEach(b=>b.onclick=()=>{g.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));sel[g.dataset.k]=b.textContent;tk()}));
+function tk(){$('tk-t').textContent=sel.tema||'Escolha um tema';$('tk-p').textContent=sel.pub||'—';$('tk-f').textContent=sel.fmt||'—';
+ $('tk-go').href=WA('Olá, professor Daniel! Vi seu site e gostaria de uma proposta de '+(sel.fmt||'palestra').toLowerCase()+(sel.tema?' sobre "'+sel.tema+'"':'')+(sel.pub?' para '+sel.pub.toLowerCase():'')+'.')}
+tk();
+</script>
+</body>
+</html>
