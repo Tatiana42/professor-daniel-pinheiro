@@ -213,7 +213,20 @@ nav .btn{padding:12px 18px;min-height:42px}
 .who b{display:block;font:600 1.2rem/1.1 'Cormorant Garamond',serif}
 .who span{font-size:.84rem;color:var(--mut)}
 .steps{counter-reset:s;display:grid;gap:14px}
-.cimg{width:100%;height:380px;object-fit:cover;object-position:center 42%;background:#fff;border-bottom:4px solid var(--red)}
+.cimg{width:100%;aspect-ratio:900/950;max-height:560px;object-fit:contain;object-position:center top;background:#fff;border-bottom:4px solid var(--red)}
+.svcs{margin-top:26px;border-top:1px solid var(--line)}
+.svcs details{border-bottom:1px solid var(--line)}
+.svcs summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:38px 1fr 24px;gap:12px;align-items:center;padding:18px 0;font:600 1.22rem/1.15 'Cormorant Garamond',serif}
+.svcs summary::-webkit-details-marker{display:none}
+.svcs summary i{font:400 1.3rem/1 'Anton';color:var(--teal);font-style:normal}
+.svcs summary:after{content:'+';font:400 1.4rem/1 'Jost';color:var(--red);transition:transform .3s;justify-self:end}
+.svcs details[open] summary:after{transform:rotate(45deg)}
+.svcs details p{padding:0 0 20px 50px;color:var(--mut);font-size:.95rem}
+.svcs details[open] p{animation:fd .5s both}
+@keyframes fd{from{opacity:0;transform:translateY(-6px)}}
+.oth{display:none;width:100%;margin-top:10px;padding:12px 14px;background:transparent;border:1px solid var(--sun);color:#fff;font:inherit;font-size:.92rem}
+.oth.show{display:block}
+.oth::placeholder{color:#8d96a3}
 .steps div{counter-increment:s;display:grid;grid-template-columns:70px 1fr;gap:18px;padding:24px;background:var(--ink);color:#f4efe5;position:relative;overflow:hidden}
 .steps div:before{content:"0" counter(s);font:400 2.8rem/1 'Anton';color:var(--sun)}
 .steps h4{font:600 1.35rem/1.1 'Cormorant Garamond',serif;margin-bottom:6px}
@@ -376,9 +389,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <p class="lead">Escolha o tema, o público e o formato. O pedido chega pronto no WhatsApp do professor.</p></div>
     <div class="palg">
       <div class="rv">
-        <div class="step"><h4>1 · Tema</h4><div class="ch" data-k="tema"><button>Cultura política e participação cidadã</button><button>Transparência pública: como acompanhar o dinheiro público</button><button>Desinformação política: como não cair</button><button>Políticas públicas na prática</button><button>Gestão pública e inovação</button><button>Como funciona o Poder Legislativo</button></div></div>
-        <div class="step"><h4>2 · Público</h4><div class="ch" data-k="pub"><button>Câmara de vereadores</button><button>Prefeitura e servidores</button><button>Escola e estudantes</button><button>Empresa</button><button>Evento e congresso</button></div></div>
-        <div class="step"><h4>3 · Formato</h4><div class="ch" data-k="fmt"><button>Palestra</button><button>Oficina prática</button><button>Mediação de debate</button><button>Aula magna</button></div></div>
+        <div class="step"><h4>1 · Tema</h4><div class="ch" data-k="tema"><button>Cultura política e participação cidadã</button><button>Transparência pública: como acompanhar o dinheiro público</button><button>Desinformação política: como não cair</button><button>Políticas públicas na prática</button><button>Gestão pública e inovação</button><button>Como funciona o Poder Legislativo</button><button data-o="1">Outro…</button><input class="oth" data-for="tema" placeholder="Escreva o tema que você precisa"></div></div>
+        <div class="step"><h4>2 · Público</h4><div class="ch" data-k="pub"><button>Câmara de vereadores</button><button>Prefeitura e servidores</button><button>Escola e estudantes</button><button>Empresa</button><button>Evento e congresso</button><button data-o="1">Outro…</button><input class="oth" data-for="pub" placeholder="Para qual público?"></div></div>
+        <div class="step"><h4>3 · Formato</h4><div class="ch" data-k="fmt"><button>Palestra</button><button>Oficina prática</button><button>Mediação de debate</button><button>Aula magna</button><button data-o="1">Outro…</button><input class="oth" data-for="fmt" placeholder="Qual formato?"></div></div>
       </div>
       <div class="ticket rv"><small>Seu convite</small><h3 id="tk-t">Escolha um tema</h3>
         <dl><dt>Público</dt><dd id="tk-p">—</dd><dt>Formato</dt><dd id="tk-f">—</dd><dt>Com</dt><dd>Prof. Dr. Daniel Pinheiro</dd></dl>
@@ -390,11 +403,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <section id="consultoria">
   <div class="wrap cgrid">
     <div class="rv"><div class="kick">Consultoria em gestão</div><h2>Pesquisa aplicada a quem <em>decide</em>.</h2>
-      <p class="lead">Diagnóstico e apoio técnico para organizações públicas e privadas que querem decidir melhor, com método e evidência.</p>
-      <div class="who"><div><b>Prefeituras</b><span>gestão, planejamento e transparência</span></div><div><b>Câmaras</b><span>capacitação de vereadores e servidores</span></div><div><b>Escolas</b><span>educação política e cidadã</span></div><div><b>Empresas</b><span>gestão e cenários de mercado</span></div></div>
+      <p class="lead">Soluções personalizadas para empresas, instituições públicas e organizações sociais e comunitárias, com método, pesquisa e evidência.</p>
+      <div class="svcs"><details open><summary><i>01</i>Estratégias de investimento em Responsabilidade Social Corporativa (RSC) e desenvolvimento comunitário</summary><p>Atender aos anseios sociais e ambientais de empresas, instituições públicas e organizações sociais e comunitárias, alinhando as estratégias aos valores e ao perfil já existentes. Desenvolvemos planos e soluções personalizadas para cada negócio.</p></details><details><summary><i>02</i>Relacionamento institucional, análise de impacto social e estudos de imagem corporativa e imagem pública</summary><p>Planejar, monitorar e avaliar, com foco na comunicação, o impacto das ações das organizações junto aos seus diversos stakeholders.</p></details><details><summary><i>03</i>Análise de indicadores sociais e ambientais para empresas, setor público, OSCs e pessoas</summary><p>Seleção e análise de indicadores personalizados de acordo com o interesse da organização, com o objetivo de aprimorar o conhecimento na área social e ambiental e desenvolver estratégias de atuação e posicionamento.</p></details><details><summary><i>04</i>Pesquisa para o desenvolvimento de comunidades</summary><p>Aproximar empresas, instituições públicas, organizações sociais e comunidade de forma estratégica, identificando o real interesse e a necessidade social dos moradores, aumentando a credibilidade das ações sociais e buscando reduzir conflitos no seu entorno.</p></details><details><summary><i>05</i>Mentoria, formação e aconselhamento de gestores</summary><p>Preparar executivos, conselheiros, acionistas, gestores, equipes, agentes públicos, políticos, figuras públicas e profissionais liberais para a atuação em gestão social, ambiental, política e comunitária, gestão pública ou gestão de organizações da sociedade civil, gerenciamento de risco, campanhas políticas e exposição pública de imagem, de acordo com o perfil de cada profissional.</p></details></div>
       <a class="btn" style="margin-top:26px" href="https://wa.me/5548996153489?text=Ol%C3%A1%2C%20professor%20Daniel%21%20Vi%20seu%20site%20e%20gostaria%20de%20conversar%20sobre%20consultoria%20em%20gest%C3%A3o." target="_blank" rel="noopener"><svg><use href="#w"/></svg>Conversar sobre consultoria</a></div>
     <div class="steps rv">
-      <img class="cimg" src="img/d_bracos.jpg" alt="Professor Daniel Pinheiro, consultor em gestão">
+      <img class="cimg" src="img/d_bracos2.jpg" alt="Professor Daniel Pinheiro, consultor em gestão">
       <div><span><h4>Diagnóstico</h4><p>Escuta, leitura de dados e entendimento do problema real da organização.</p></span></div>
       <div><span><h4>Plano</h4><p>Recomendações claras, com base em evidência e no que já funciona em outros lugares.</p></span></div>
       <div><span><h4>Acompanhamento</h4><p>Capacitação da equipe e apoio na implementação, até virar rotina.</p></span></div>
@@ -523,7 +536,7 @@ ml();
 
 // palestra builder
 const sel={tema:'',pub:'',fmt:''};
-document.querySelectorAll('.ch').forEach(g=>g.querySelectorAll('button').forEach(b=>b.onclick=()=>{g.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));sel[g.dataset.k]=b.textContent;tk()}));
+document.querySelectorAll('.ch').forEach(g=>{const inp=g.querySelector('.oth');g.querySelectorAll('button').forEach(b=>b.onclick=()=>{g.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));if(b.dataset.o){inp.classList.add('show');inp.focus();sel[g.dataset.k]=inp.value.trim()}else{inp.classList.remove('show');sel[g.dataset.k]=b.textContent}tk()});inp.oninput=()=>{sel[g.dataset.k]=inp.value.trim();tk()}});
 function tk(){$('tk-t').textContent=sel.tema||'Escolha um tema';$('tk-p').textContent=sel.pub||'—';$('tk-f').textContent=sel.fmt||'—';
  $('tk-go').href=WA('Olá, professor Daniel! Vi seu site e gostaria de uma proposta de '+(sel.fmt||'palestra').toLowerCase()+(sel.tema?' sobre "'+sel.tema+'"':'')+(sel.pub?' para '+sel.pub.toLowerCase():'')+'.')}
 tk();
